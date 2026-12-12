@@ -2,6 +2,8 @@
 
 **Live Demo:** [MindScope](https://mindscope-eumv.onrender.com)
 
+*Note: The application is hosted on Render's free tier. If it has been inactive, the initial loading may take up to a minute. Subsequent visits should be faster.*
+
 A machine learning-based web application that estimates a mental health score based on user-provided lifestyle and behavioural information.
 
 ## Overview

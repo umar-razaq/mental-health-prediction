@@ -8,9 +8,21 @@ const API_URL = "/predict";
 // Editable score bands used only for the small label under the gauge.
 // These are descriptive, not diagnostic — change freely.
 const SCORE_BANDS = [
-  { max: 40, label: "Room to recover", description: "The inputs you gave line up with lower scores in the training data — mostly driven by sleep, stress and usage balance. Small changes to any of those tend to move this number." },
-  { max: 70, label: "Holding steady", description: "This sits in the middle of the range the model has seen. Nothing here is flagged as unusual — the exact factors depend on how each input weighed in." },
-  { max: 101, label: "Trending strong", description: "Your answers land toward the higher end of the model's training range, typically associated with more balanced sleep, study and screen habits." },
+  {
+    max: 40,
+    label: "Room to recover",
+    description: "Your estimated score falls in the lower range. Take this as an opportunity to reflect on your daily habits and overall well-being."
+  },
+  {
+    max: 70,
+    label: "Holding steady",
+    description: "Your estimated score falls in the middle range. Continue paying attention to your daily routines and maintaining a healthy balance."
+  },
+  {
+    max: 101,
+    label: "Trending strong",
+    description: "Your estimated score falls in the higher range. Keep building positive daily habits that support your overall well-being."
+  },
 ];
 
 const GAUGE_CIRCUMFERENCE = 2 * Math.PI * 86; // matches r=86 in the SVG

@@ -1,0 +1,146 @@
+# Mental Health Prediction System
+
+A Machine Learning-based web application developed to explore the relationship between social media usage and students' mental health.
+
+## Overview
+
+The Mental Health Prediction System is designed to analyze student-related data and generate predictions using machine learning techniques.
+
+The project combines data analysis, machine learning, and web development to provide an interactive interface through which users can submit information and receive model-generated predictions.
+
+It demonstrates the practical application of machine learning by integrating a trained model into a web-based application.
+
+## Objectives
+
+- Explore the potential relationship between social media usage and students' mental health.
+- Perform data preprocessing and exploratory data analysis.
+- Apply machine learning techniques to develop a predictive model.
+- Integrate the trained model into a web application.
+- Understand the practical implementation of machine learning in a real-world-style application.
+
+## Features
+
+- Machine learning-based predictions.
+- Interactive web-based user interface.
+- Python-based backend.
+- Integration of a trained machine learning model.
+- Data analysis and model development using Jupyter Notebook.
+
+## Technologies Used
+
+**Programming Languages**
+
+- Python
+- HTML
+- CSS
+- JavaScript
+
+**Machine Learning and Data Analysis**
+
+- Pandas
+- NumPy
+- Scikit-learn
+- Jupyter Notebook
+
+Dataset
+
+**Dataset Name:** Student Social Media And Mental Health Impact
+
+The project uses a dataset containing student-related information about social media usage and mental health.
+
+The dataset is provided in CSV format and is used for data exploration, preprocessing, model development, and training.
+
+## Machine Learning Workflow
+
+The machine learning development process includes the following stages:
+
+1. Data loading and exploration.
+2. Data cleaning and preprocessing.
+3. Exploratory Data Analysis (EDA).
+4. Feature selection and preparation.
+5. Model training.
+6. Model evaluation.
+7. Saving the trained model.
+8. Integrating the model into the web application.
+
+The trained model is saved as a Pickle (`.pkl`) file and loaded by the Python backend to generate predictions.
+
+## Project Structure
+
+```text
+Mental-Health-Prediction/
+│
+├── .gitignore
+├── .python-version
+├── ML_project.ipynb
+├── Mental_Health_Model.pkl
+├── Student Social Media And Mental Health Impact.csv
+├── index.html
+├── main.py
+├── requirements.txt
+├── script.js
+├── style.css
+└── README.md
+```
+
+## Installation and Setup
+
+Follow these steps to run the project locally.
+
+### 1. Clone the Repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+### 2. Navigate to the Project Directory
+
+```bash
+cd YOUR_REPOSITORY_NAME
+```
+
+### 3. Create a Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+### 4. Activate the Virtual Environment
+
+For Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+### 5. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 6. Run the Application
+
+Start the Python backend using the appropriate command for the framework configured in `main.py`.
+
+Open the application in your web browser using the local URL displayed by the backend.
+
+## Limitations
+
+- Predictions depend on the quality and characteristics of the dataset.
+- Model performance may vary when applied to data outside the training dataset.
+- The model is developed for educational purposes and is not intended for clinical use.
+
+## Disclaimer
+
+This project is developed for educational and academic purposes only. It is not a medical diagnostic tool and should not be used as a substitute for professional mental health assessment, diagnosis, or treatment.
+
+## Author
+
+**Umar Razaq**
+
+BS Computer Science
+
+## License
+
+This project is intended for educational and academic purposes.

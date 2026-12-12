@@ -1,6 +1,6 @@
 # MindScope – Mental Health Prediction
 
-**Live Demo:** [Try MindScope](https://mindscope-eumv.onrender.com)
+**Live Demo:** [MindScope](https://mindscope-eumv.onrender.com)
 
 A machine learning-based web application that estimates a mental health score based on user-provided lifestyle and behavioural information.
 

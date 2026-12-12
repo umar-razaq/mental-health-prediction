@@ -4,7 +4,7 @@
 
 *Note: The application is hosted on Render's free tier. If it has been inactive, the initial loading may take up to a minute. Subsequent visits should be faster.*
 
-A machine learning-based web application that estimates a mental health score based on user-provided lifestyle and behavioural information.
+A machine learning-based web application that estimates a mental health score (a continuous score from ~3 to ~10) based on user-provided lifestyle and behavioural information such as social media habits, study time, sleep, physical activity, and stress level. This is a **regression** problem since the target is a number, not a category.
 
 ## Overview
 

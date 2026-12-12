@@ -1,6 +1,8 @@
-# Mental Health Prediction System
+# MindScope – Mental Health Prediction
 
-A Machine Learning-based web application developed to explore the relationship between social media usage and students' mental health.
+**Live Demo:** [Try MindScope](https://mindscope-eumv.onrender.com)
+
+A machine learning-based web application that estimates a mental health score based on user-provided lifestyle and behavioural information.
 
 ## Overview
 

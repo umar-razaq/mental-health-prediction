@@ -74,7 +74,10 @@ The trained model is saved as a Pickle (`.pkl`) file and loaded by the Python ba
 ```text
 Mental-Health-Prediction/
 │
-├── .gitignore  
+├── report/
+│   └── MindScope ML Project Report.pdf
+│
+├── .gitignore
 ├── .python-version
 ├── ML_project.ipynb
 ├── Mental_Health_Model.pkl
@@ -83,7 +86,7 @@ Mental-Health-Prediction/
 ├── index.html
 ├── main.py
 ├── requirements.txt
-├── script.js 
+├── script.js
 └── style.css
 ```
 
@@ -144,6 +147,13 @@ This project is developed for educational and academic purposes only. It is not 
 **Umar Razaq**
 
 BS Computer Science
+
+## 📄 Project Report
+
+The complete semester project report, including methodology,
+model development, evaluation, and results.
+
+[View Semester Project Report (PDF)](report/MindScope%20ML%20Project%20Report.pdf)
 
 ## License
 

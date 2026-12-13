@@ -81,7 +81,7 @@ Mental-Health-Prediction/
 ├── README.md
 ├── Student Social Media And Mental Health Impact.csv
 ├── index.html
-├──  main.py
+├── main.py
 ├── requirements.txt
 ├── script.js 
 └── style.css

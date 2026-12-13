@@ -9,19 +9,22 @@ const API_URL = "/predict";
 // These are descriptive, not diagnostic — change freely.
 const SCORE_BANDS = [
   {
-    max: 40,
+    max: 4,
     label: "Room to recover",
-    description: "Your estimated score falls in the lower range. Take this as an opportunity to reflect on your daily habits and overall well-being."
+    description:
+      "Your estimated score falls in the lower range. Take this as an opportunity to reflect on your daily habits and overall well-being.",
   },
   {
-    max: 70,
+    max: 7,
     label: "Holding steady",
-    description: "Your estimated score falls in the middle range. Continue paying attention to your daily routines and maintaining a healthy balance."
+    description:
+      "Your estimated score falls in the middle range. Continue paying attention to your daily routines and maintaining a healthy balance.",
   },
   {
-    max: 101,
+    max: 11,
     label: "Trending strong",
-    description: "Your estimated score falls in the higher range. Keep building positive daily habits that support your overall well-being."
+    description:
+      "Your estimated score falls in the higher range. Keep building positive daily habits that support your overall well-being.",
   },
 ];
 
@@ -48,7 +51,9 @@ const navCta = document.getElementById("navCta");
    ========================================================================== */
 
 function scrollToAssessment() {
-  document.getElementById("assessment").scrollIntoView({ behavior: "smooth", block: "start" });
+  document
+    .getElementById("assessment")
+    .scrollIntoView({ behavior: "smooth", block: "start" });
 }
 
 startBtn.addEventListener("click", scrollToAssessment);
@@ -93,8 +98,14 @@ function validateField(fieldName, rawValue) {
       setFieldError(fieldName, "Whole numbers only.");
       return false;
     }
-    if (num < rule.min || (rule.max !== null && rule.max !== undefined && num > rule.max)) {
-      const range = rule.max !== null && rule.max !== undefined ? `${rule.min}–${rule.max}` : `${rule.min} or above`;
+    if (
+      num < rule.min ||
+      (rule.max !== null && rule.max !== undefined && num > rule.max)
+    ) {
+      const range =
+        rule.max !== null && rule.max !== undefined
+          ? `${rule.min}–${rule.max}`
+          : `${rule.min} or above`;
       setFieldError(fieldName, `Must be between ${range}.`);
       return false;
     }
@@ -106,9 +117,18 @@ function validateField(fieldName, rawValue) {
 
 function validateForm(formData) {
   const fieldNames = [
-    "age", "gender", "country", "academic_level",
-    "most_used_platform", "purpose_of_use", "avg_daily_usage_hours", "daily_unlocks",
-    "study_hours", "physical_activity_hours", "sleep_hours_per_night", "stress_level",
+    "age",
+    "gender",
+    "country",
+    "academic_level",
+    "most_used_platform",
+    "purpose_of_use",
+    "avg_daily_usage_hours",
+    "daily_unlocks",
+    "study_hours",
+    "physical_activity_hours",
+    "sleep_hours_per_night",
+    "stress_level",
   ];
 
   let isValid = true;
@@ -159,7 +179,9 @@ async function requestPrediction(payload) {
       body: JSON.stringify(payload),
     });
   } catch (networkError) {
-    throw new Error("Unable to connect to the prediction server. Please make sure the FastAPI backend is running.");
+    throw new Error(
+      "Unable to connect to the prediction server. Please make sure the FastAPI backend is running.",
+    );
   }
 
   if (!response.ok) {
@@ -167,19 +189,27 @@ async function requestPrediction(payload) {
     try {
       const errBody = await response.json();
       detail = errBody?.detail ? ` (${JSON.stringify(errBody.detail)})` : "";
-    } catch (_) { /* body wasn't JSON — ignore */ }
-    throw new Error(`The server rejected the request (status ${response.status}).${detail ? " Check your inputs and try again." : ""}`);
+    } catch (_) {
+      /* body wasn't JSON — ignore */
+    }
+    throw new Error(
+      `The server rejected the request (status ${response.status}).${detail ? " Check your inputs and try again." : ""}`,
+    );
   }
 
   let data;
   try {
     data = await response.json();
   } catch (parseError) {
-    throw new Error("The server sent back something unexpected. Please try again.");
+    throw new Error(
+      "The server sent back something unexpected. Please try again.",
+    );
   }
 
   if (typeof data.predicted_mental_health_score !== "number") {
-    throw new Error("The server response didn't include a score. Please try again.");
+    throw new Error(
+      "The server response didn't include a score. Please try again.",
+    );
   }
 
   return data.predicted_mental_health_score;
@@ -192,7 +222,9 @@ async function requestPrediction(payload) {
 function setLoading(isLoading) {
   submitBtn.disabled = isLoading;
   submitBtn.classList.toggle("is-loading", isLoading);
-  submitBtn.querySelector(".btn-label").textContent = isLoading ? "Analyzing your responses…" : "Predict my score";
+  submitBtn.querySelector(".btn-label").textContent = isLoading
+    ? "Analyzing your responses…"
+    : "Predict my score";
 }
 
 /* ==========================================================================
@@ -200,19 +232,21 @@ function setLoading(isLoading) {
    ========================================================================== */
 
 function getBand(score) {
-  return SCORE_BANDS.find((band) => score < band.max) || SCORE_BANDS[SCORE_BANDS.length - 1];
+  return (
+    SCORE_BANDS.find((band) => score < band.max) ||
+    SCORE_BANDS[SCORE_BANDS.length - 1]
+  );
 }
 
 function renderResult(score) {
-  const clamped = Math.max(0, Math.min(100, score));
+  const clamped = Math.max(0, Math.min(10, score));
   const band = getBand(clamped);
 
   scoreNumber.textContent = score.toFixed(2);
   scoreLabel.textContent = band.label;
   scoreDescription.textContent = band.description;
 
-  const offset = GAUGE_CIRCUMFERENCE * (1 - clamped / 100);
-  // Reset then animate on the next frame so the transition actually plays.
+  const offset = GAUGE_CIRCUMFERENCE * (1 - clamped / 10); // Reset then animate on the next frame so the transition actually plays.
   gaugeFill.style.transition = "none";
   gaugeFill.style.strokeDashoffset = String(GAUGE_CIRCUMFERENCE);
   requestAnimationFrame(() => {

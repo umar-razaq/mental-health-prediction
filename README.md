@@ -74,17 +74,17 @@ The trained model is saved as a Pickle (`.pkl`) file and loaded by the Python ba
 ```text
 Mental-Health-Prediction/
 │
-├── .gitignore
+├── .gitignore  
 ├── .python-version
 ├── ML_project.ipynb
 ├── Mental_Health_Model.pkl
+├── README.md
 ├── Student Social Media And Mental Health Impact.csv
 ├── index.html
-├── main.py
+├──  main.py
 ├── requirements.txt
-├── script.js
-├── style.css
-└── README.md
+├── script.js 
+└── style.css
 ```
 
 ## Installation and Setup

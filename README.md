@@ -32,21 +32,21 @@ It demonstrates the practical application of machine learning by integrating a t
 
 ## Technologies Used
 
-**Programming Languages**
+### Programming Languages
 
 - Python
 - HTML
 - CSS
 - JavaScript
 
-**Machine Learning and Data Analysis**
+### Machine Learning and Data Analysis
 
 - Pandas
 - NumPy
 - Scikit-learn
 - Jupyter Notebook
 
-Dataset
+### Dataset
 
 **Dataset Name:** Student Social Media And Mental Health Impact
 
@@ -72,7 +72,7 @@ The trained model is saved as a Pickle (`.pkl`) file and loaded by the Python ba
 ## Project Structure
 
 ```text
-Mental-Health-Prediction/
+mental-health-prediction/
 │
 ├── report/
 │   └── MindScope ML Project Report.pdf
@@ -97,13 +97,13 @@ Follow these steps to run the project locally.
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/umar-razaq/mental-health-prediction.git
 ```
 
 ### 2. Navigate to the Project Directory
 
 ```bash
-cd YOUR_REPOSITORY_NAME
+cd mental-health-prediction
 ```
 
 ### 3. Create a Virtual Environment
@@ -114,10 +114,22 @@ python -m venv venv
 
 ### 4. Activate the Virtual Environment
 
-For Windows:
+**For Windows:**
 
 ```bash
 venv\Scripts\activate
+```
+
+**For macOS:**
+
+```bash
+source venv/bin/activate
+```
+
+**For Linux:**
+
+```bash
+source venv/bin/activate
 ```
 
 ### 5. Install Dependencies
@@ -148,10 +160,9 @@ This project is developed for educational and academic purposes only. It is not 
 
 BS Computer Science
 
-## 📄 Project Report
+## Project Report
 
-The complete semester project report, including methodology,
-model development, evaluation, and results.
+The complete semester project report, including methodology, model development, evaluation, and results.
 
 [View Semester Project Report (PDF)](report/MindScope%20ML%20Project%20Report.pdf)
 
